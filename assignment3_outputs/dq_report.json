@@ -1,0 +1,9 @@
+{
+  "raw_records": 541909,
+  "bronze_quarantine": 0,
+  "duplicates_removed": 5268,
+  "rejected_non_product_code": 2989,
+  "rejected_zero_or_negative_price": 2480,
+  "returns": 8668,
+  "sales": 522504
+}

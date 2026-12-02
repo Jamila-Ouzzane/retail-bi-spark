@@ -1,0 +1,39 @@
+country,iso3,region,revenue,orders,customers,revenue_share_pct,rank
+United Kingdom,GBR,UK,8724045.22,17901,3916,85.14,1
+Netherlands,NLD,Europe,283889.34,93,9,2.77,2
+EIRE,IRL,Europe,270850.86,282,3,2.64,3
+Germany,DEU,Europe,205381.15,443,94,2.0,4
+France,FRA,Europe,184493.0,382,87,1.8,5
+Australia,AUS,Oceania,138103.81,56,9,1.35,6
+Spain,ESP,Europe,55706.56,88,30,0.54,7
+Switzerland,CHE,Europe,53065.6,50,21,0.52,8
+Japan,JPN,Asia and Middle East,37416.37,19,8,0.37,9
+Belgium,BEL,Europe,36927.34,98,25,0.36,10
+Sweden,SWE,Europe,36828.83,34,8,0.36,11
+Norway,NOR,Europe,32454.64,32,10,0.32,12
+Portugal,PRT,Europe,26951.11,50,19,0.26,13
+Channel Islands,,Europe,19997.54,25,9,0.2,14
+Finland,FIN,Europe,18344.88,40,12,0.18,15
+Denmark,DNK,Europe,18211.34,18,9,0.18,16
+Italy,ITA,Europe,15820.24,35,14,0.15,17
+Cyprus,CYP,Europe,13167.16,14,8,0.13,18
+Hong Kong,HKG,Asia and Middle East,9744.19,7,0,0.1,19
+Singapore,SGP,Asia and Middle East,9120.39,4,1,0.09,20
+Austria,AUT,Europe,8742.68,17,11,0.09,21
+Israel,ISR,Asia and Middle East,8129.41,8,3,0.08,22
+Poland,POL,Europe,6974.65,19,6,0.07,23
+Unspecified,,Unknown,4740.94,13,4,0.05,24
+Greece,GRC,Europe,4425.52,5,4,0.04,25
+Iceland,ISL,Europe,4310.0,7,1,0.04,26
+USA,USA,Americas,3580.39,5,4,0.03,27
+Canada,CAN,Americas,3115.44,5,4,0.03,28
+Malta,MLT,Europe,2070.59,5,2,0.02,29
+United Arab Emirates,ARE,Asia and Middle East,1864.78,2,2,0.02,30
+Lebanon,LBN,Asia and Middle East,1693.88,1,1,0.02,31
+Lithuania,LTU,Europe,1661.06,4,1,0.02,32
+European Community,,Europe,1159.25,3,1,0.01,33
+Brazil,BRA,Americas,1143.6,1,1,0.01,34
+RSA,ZAF,Africa,1002.31,1,1,0.01,35
+Czech Republic,CZE,Europe,786.74,2,1,0.01,36
+Bahrain,BHR,Asia and Middle East,754.14,3,2,0.01,37
+Saudi Arabia,SAU,Asia and Middle East,145.92,1,1,0.0,38
